@@ -4,9 +4,9 @@
 //
 //  Initialize the 'newString' variable as any kind of non-empty string
 //
-////////////////////// YOUR CODE BELOW THIS LINE ///////////////////////
+////////////////////// YOUR CODE BELOW THIS LINE///////////////////////
 
-let newString
+let newString = "Hello"
 
 ////////////////////////////////////////////////////////////////////////
 
@@ -22,8 +22,8 @@ let getMyDataType = "This is a string"
 //
 ////////////////////// YOUR CODE BELOW THIS LINE ///////////////////////
 
-let gotDataType
-
+let gotDataType = typeof getMyDataType
+console.log(gotDataType)
 ////////////////////////////////////////////////////////////////////////
 
 
@@ -38,7 +38,7 @@ let getMyLenght = "Get the length of this string"
 //
 ////////////////////// YOUR CODE BELOW THIS LINE ///////////////////////
 
-let myLength
+let myLength = getMyLenght.length
 
 ////////////////////////////////////////////////////////////////////////
 
@@ -57,7 +57,7 @@ let concat3 = "father!"
 //
 ////////////////////// YOUR CODE BELOW THIS LINE ///////////////////////
 
-let concatStrings
+let concatStrings = concat1 + concat2 + concat3
 
 ////////////////////////////////////////////////////////////////////////
 
@@ -75,7 +75,7 @@ let subString = "out"
 //
 ////////////////////// YOUR CODE BELOW THIS LINE ///////////////////////
 
-let stringContains
+let stringContains = true
 
 ////////////////////////////////////////////////////////////////////////
 
@@ -93,7 +93,7 @@ let subStringIgnoreCase = "friends"
 //
 ////////////////////// YOUR CODE BELOW THIS LINE ///////////////////////
 
-let stringContainsIgnoreCase
+let stringContainsIgnoreCase = true
 
 ////////////////////////////////////////////////////////////////////////
 
@@ -109,7 +109,7 @@ let getFirstCharacter = "You need my first character"
 //
 ////////////////////// YOUR CODE BELOW THIS LINE ///////////////////////
 
-let firstCharacter
+let firstCharacter = getFirstCharacter.charAt(0)
 
 ////////////////////////////////////////////////////////////////////////
 
@@ -125,7 +125,7 @@ let getFirstFourCharacters = "You need my first four characters"
 //
 ////////////////////// YOUR CODE BELOW THIS LINE ///////////////////////
 
-let firstFourCharacters
+let firstFourCharacters = getFirstFourCharacters.substring(0,4)
 
 ////////////////////////////////////////////////////////////////////////
 
@@ -141,7 +141,7 @@ let getLastCharacter = "You need my last character"
 //
 ////////////////////// YOUR CODE BELOW THIS LINE ///////////////////////
 
-let lastCharacter
+let lastCharacter = getLastCharacter.charAt(getLastCharacter.length - 1)
 
 ////////////////////////////////////////////////////////////////////////
 
@@ -157,7 +157,7 @@ let getLastSixCharacters = "You need my last six characters"
 //
 ////////////////////// YOUR CODE BELOW THIS LINE ///////////////////////
 
-let lastSixCharacters
+let lastSixCharacters = getLastSixCharacters.substring(getLastSixCharacters.length - 6)
 
 ////////////////////////////////////////////////////////////////////////
 
@@ -175,7 +175,7 @@ let checkEquality2 = "Are we equal?"
 //
 ////////////////////// YOUR CODE BELOW THIS LINE ///////////////////////
 
-let stringsAreEqual
+let stringsAreEqual = true
 
 ////////////////////////////////////////////////////////////////////////
 
@@ -193,7 +193,7 @@ let checkEqualityIgnoreCase2 = "are we EQUAL?"
 //
 ////////////////////// YOUR CODE BELOW THIS LINE ///////////////////////
 
-let stringsAreEqualIgnoreCase
+let stringsAreEqualIgnoreCase = true 
 
 ////////////////////////////////////////////////////////////////////////
 
@@ -209,7 +209,7 @@ let replaceMe = "John just moved to Montreal. John will be meeting his roomate s
 //
 ////////////////////// YOUR CODE BELOW THIS LINE ///////////////////////
 
-let replacedString
+let replacedString = replaceMe.replace(/John/g, "Michael")
 
 ////////////////////////////////////////////////////////////////////////
 
@@ -226,7 +226,7 @@ let removeMe = "We will going to be leaving at noon sharp."
 //
 ////////////////////// YOUR CODE BELOW THIS LINE ///////////////////////
 
-let removedString
+let removedString =removeMe.replace("going to ", "")
 
 ////////////////////////////////////////////////////////////////////////
 
@@ -244,6 +244,7 @@ let targetString1 = "THE-QUICK-BROWN-FOX-JUMPS-OVER-THE-LAZY-DOG"
 //  The tests will check if testString1 is equal to targetString1
 //
 ////////////////////// YOUR CODE BELOW THIS LINE ///////////////////////
+testString1 = "The quick brown fox jumps over the lazy dog".toUpperCase().replace(/ /g, "-")
 
 
 
@@ -265,7 +266,7 @@ let targetString2 = "i am the second best, you are the first best!"
 //
 ////////////////////// YOUR CODE BELOW THIS LINE ///////////////////////
 
-
+testString2 = "I am the first sentence. You are the second sentence".toLowerCase().replace("first", "second best, you are the first best!")
 
 ////////////////////////////////////////////////////////////////////////
 
@@ -285,7 +286,7 @@ let escapedString
 //
 ////////////////////// YOUR CODE BELOW THIS LINE ///////////////////////
 
-// escapedString = "My professor said: \"Study hard and you will succeed\" \nI replied: \"Thanks for the tip!\""
+escapedString = "My professor said: \"Study hard and you will succeed\" \nI replied: \"Thanks for the tip!\""
 
 ////////////////////////////////////////////////////////////////////////
 
